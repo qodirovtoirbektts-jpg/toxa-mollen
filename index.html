@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOLLEN (Toxa) — Tabiiy Ipak Choyshablar & Hashamatli Uy To'qimachiligi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Top Luxury Announcement -->
+  <div class="luxury-bar">
+    <span>Eksklyuziv Yangi To'plam: 22 Momme Tut Ipagidan (Mulberry Silk) Tayyorlangan Choyshablar</span>
+    <a href="#collection">To'plamni Ko'rish</a>
+  </div>
+
+  <!-- Header -->
+  <header class="mollen-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <a href="#collection">Kolleksiya</a>
+        <a href="#philosophy">Falsafa</a>
+        <a href="#silk-guide">Ipak Qo'llanmasi</a>
+      </div>
+
+      <div class="header-center">
+        <a href="#" class="brand-title">MOLLEN <span class="toxa-sub">Toxa</span></a>
+      </div>
+
+      <div class="header-right">
+        <div class="cart-trigger" id="cartBtn">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-count" id="cartCountBadge">0</span>
+        </div>
+        <button class="btn btn-gold" id="btnConsultation">VIP Maslahat</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-mollen">
+    <div class="container hero-content-center">
+      <span class="hero-subtitle">100% Organik Mulberry Ipagi</span>
+      <h1 class="hero-title">Uyqu — Sizning eng oliy hashamatingiz</h1>
+      <p class="hero-desc">
+        MOLLEN — tabiatning eng nozik in'omi bo'lmish ipakdan yaratilgan nafis choyshablar, kastyumlar va uy aksessuarlari kolleksiyasi. Teringiz va sochlaringiz har kecha shohona parvarishda.
+      </p>
+      <div class="hero-actions">
+        <a href="#collection" class="btn btn-gold btn-lg">Kolleksiyani Xarid Qilish</a>
+        <a href="#silk-guide" class="btn btn-outline-light btn-lg">Momme Zichligini Tanlash</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Showcase / Collection -->
+  <section class="section" id="collection">
+    <div class="container">
+      <div class="section-title-wrap text-center">
+        <span class="sub-heading">Kutyur Uy To'qimachiligi</span>
+        <h2>Eng Saralangan Ipak Mahsulotlari</h2>
+        <div class="gold-divider"></div>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="filter-tabs">
+        <button class="tab-btn active" data-filter="all">Barchasi</button>
+        <button class="tab-btn" data-filter="bedding">Choyshab To'plamlari</button>
+        <button class="tab-btn" data-filter="sleepwear">Kastyum va Pijamalar</button>
+        <button class="tab-btn" data-filter="accessories">Ipak Niqob & Yostiqlar</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Product 1 -->
+        <div class="product-card" data-category="bedding">
+          <div class="card-img-wrap">
+            <div class="product-badge">Best Seller</div>
+            <div class="silk-texture-mock p1"></div>
+            <button class="btn-quick-add" data-id="1" data-name="Imperial Mulberry Choyshab To'plami" data-price="380">Savatga Qo'shish</button>
+          </div>
+          <div class="product-info">
+            <span class="prod-grade">22 Momme • 100% Tut Ipagi</span>
+            <h3>Imperial Mulberry Choyshab To'plami</h3>
+            <p class="price">$380.00 USD</p>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-category="sleepwear">
+          <div class="card-img-wrap">
+            <div class="product-badge">Yangi</div>
+            <div class="silk-texture-mock p2"></div>
+            <button class="btn-quick-add" data-id="2" data-name="Nafis Ipak Kimono & Halati" data-price="240">Savatga Qo'shish</button>
+          </div>
+          <div class="product-info">
+            <span class="prod-grade">19 Momme • Marvarid Qaymoq</span>
+            <h3>Nafis Ipak Kimono & Halati</h3>
+            <p class="price">$240.00 USD</p>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-category="accessories">
+          <div class="card-img-wrap">
+            <div class="silk-texture-mock p3"></div>
+            <button class="btn-quick-add" data-id="3" data-name="Beauty Rest Ipak Uyqu Niqobi" data-price="65">Savatga Qo'shish</button>
+          </div>
+          <div class="product-info">
+            <span class="prod-grade">25 Momme • Oltin Rang</span>
+            <h3>Beauty Rest Ipak Uyqu Niqobi</h3>
+            <p class="price">$65.00 USD</p>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card" data-category="bedding">
+          <div class="card-img-wrap">
+            <div class="silk-texture-mock p4"></div>
+            <button class="btn-quick-add" data-id="4" data-name="Qirollik Shokolad Yostiq Jildlari" data-price="120">Savatga Qo'shish</button>
+          </div>
+          <div class="product-info">
+            <span class="prod-grade">22 Momme • 2 dona to'plam</span>
+            <h3>Qirollik Shokolad Yostiq Jildlari</h3>
+            <p class="price">$120.00 USD</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Momme Guide Section -->
+  <section class="section bg-sand" id="silk-guide">
+    <div class="container">
+      <div class="guide-grid">
+        <div class="guide-text">
+          <span class="sub-heading">Ipak Zichligi va Sifat Mezonlari</span>
+          <h2>Momme (mm) nima va qay birini tanlash kerak?</h2>
+          <p>
+            Momme — ipak matosining zichligi va chidamliligini o'lchaydigan an'anaviy yapon birligi. Raqam qanchalik yuqori bo'lsa, ipak tolalari shunchalik zich, silliq va umri uzoq bo'ladi.
+          </p>
+          
+          <div class="momme-selector">
+            <div class="momme-btn-group">
+              <button class="m-select active" data-momme="19">19 Momme</button>
+              <button class="m-select" data-momme="22">22 Momme (Oltin Standart)</button>
+              <button class="m-select" data-momme="25">25 Momme (Ultra Kutyur)</button>
+            </div>
+            <div class="momme-details-box" id="mommeDetailsBox">
+              <h4 id="mommeTitle">19 Momme — Kundalik Nafislik</h4>
+              <p id="mommeDesc">Yengil, nafas oluvchi va yozgi pijama hamda yengil ro'mollar uchun eng qulay vazn. Teringizga salqinlik baxsh etadi.</p>
+              <div class="silk-perks">
+                <span><i class="fa-solid fa-check"></i> Gipooallergen</span>
+                <span><i class="fa-solid fa-check"></i> Termoregulyatsiya</span>
+                <span><i class="fa-solid fa-check"></i> Soch sinishini 43% kamaytiradi</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="guide-visual">
+          <div class="silk-showcase-box">
+            <div class="silk-drape-visual"></div>
+            <div class="silk-badge-stamp">
+              <span>OEKO-TEX®</span>
+              <small>STANDARD 100</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy -->
+  <section class="section" id="philosophy">
+    <div class="container text-center max-w-800">
+      <span class="sub-heading">MOLLEN Falsafasi</span>
+      <h2>"Sokinlik, Go'zallik va Vaqt Sinovidan O'tgan Sifat"</h2>
+      <p class="lead-quote">
+        Biz har bir mahsulotni shunchaki mato emas, balki sizning ruhiy xotirjamligingiz va salomatligingizning muhim bir qismi sifatida yaratamiz. Sintetik qo'shimchalardan xoli, tabiat bilan to'liq uyg'unlik.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="mollen-footer">
+    <div class="container footer-content">
+      <div class="f-brand">
+        <h3>MOLLEN <span class="toxa-sub">Toxa</span></h3>
+        <p>Premium ipak uy to'qimachiligi va kutyur mahsulotlari.</p>
+        <small>© 2026 Toxa (qodirovtoirbektts-jpg). Barcha huquqlar himoyalangan.</small>
+      </div>
+      <div class="f-links">
+        <h4>Kolleksiyalar</h4>
+        <a href="#collection">Yotoq to'plamlari</a>
+        <a href="#collection">Ipak Pijamalar</a>
+        <a href="#collection">Uyqu Niqoblari</a>
+      </div>
+      <div class="f-links">
+        <h4>Qo'llab-quvvatlash</h4>
+        <a href="#silk-guide">Ipakka qanday qarash kerak?</a>
+        <a href="#">Yetkazib berish xizmati</a>
+        <a href="#">Kafolat va qaytarish</a>
+      </div>
+      <div class="f-newsletter">
+        <h4>Privilege Club</h4>
+        <p>Yangi to'plamlar va shaxsiy takliflardan birinchi bo'lib xabardor bo'ling.</p>
+        <div class="input-subscribe">
+          <input type="email" placeholder="Elektron pochtangiz...">
+          <button class="btn btn-gold">Obuna</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast-mollen" id="mollenToast">Savatga qo'shildi</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
