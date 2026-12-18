@@ -3,220 +3,140 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MOLLEN (Toxa) — Tabiiy Ipak Choyshablar & Hashamatli Uy To'qimachiligi</title>
+  <title>IPAKCHI (Toxa) — Margʻilon ipagidan choyshab va roʻmollar</title>
+  <meta name="description" content="IPAKCHI — Margʻilonda toʻqilgan tabiiy ipakdan choyshab, yostiq jildi va roʻmollar. Momme zichligi boʻyicha qoʻllanma, parvarish, sovgʻa qadogʻi.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Top Luxury Announcement -->
-  <div class="luxury-bar">
-    <span>Eksklyuziv Yangi To'plam: 22 Momme Tut Ipagidan (Mulberry Silk) Tayyorlangan Choyshablar</span>
-    <a href="#collection">To'plamni Ko'rish</a>
-  </div>
-
-  <!-- Header -->
-  <header class="mollen-header">
-    <div class="container header-inner">
-      <div class="header-left">
-        <a href="#collection">Kolleksiya</a>
-        <a href="#philosophy">Falsafa</a>
-        <a href="#silk-guide">Ipak Qo'llanmasi</a>
-      </div>
-
-      <div class="header-center">
-        <a href="#" class="brand-title">MOLLEN <span class="toxa-sub">Toxa</span></a>
-      </div>
-
-      <div class="header-right">
-        <div class="cart-trigger" id="cartBtn">
-          <i class="fa-solid fa-bag-shopping"></i>
-          <span class="cart-count" id="cartCountBadge">0</span>
-        </div>
-        <button class="btn btn-gold" id="btnConsultation">VIP Maslahat</button>
-      </div>
+  <header class="header">
+    <div class="container header-row">
+      <a href="#" class="logo">Ipakchi<span class="logo-badge">Toxa</span></a>
+      <nav class="nav" id="nav">
+        <a href="#mahsulotlar">Mahsulotlar</a>
+        <a href="#momme">Momme nima?</a>
+        <a href="#parvarish">Parvarish</a>
+        <a href="#biz">Biz haqimizda</a>
+      </nav>
+      <button class="icon-btn cart-btn" id="cartOpen" aria-label="Savat"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cartCount">0</span></button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menyu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero-mollen">
-    <div class="container hero-content-center">
-      <span class="hero-subtitle">100% Organik Mulberry Ipagi</span>
-      <h1 class="hero-title">Uyqu — Sizning eng oliy hashamatingiz</h1>
-      <p class="hero-desc">
-        MOLLEN — tabiatning eng nozik in'omi bo'lmish ipakdan yaratilgan nafis choyshablar, kastyumlar va uy aksessuarlari kolleksiyasi. Teringiz va sochlaringiz har kecha shohona parvarishda.
-      </p>
-      <div class="hero-actions">
-        <a href="#collection" class="btn btn-gold btn-lg">Kolleksiyani Xarid Qilish</a>
-        <a href="#silk-guide" class="btn btn-outline-light btn-lg">Momme Zichligini Tanlash</a>
+  <main>
+    <section class="hero container">
+      <div class="hero-text">
+        <h1>Ipak — Margʻilondan, <em>uyingizgacha</em></h1>
+        <p>Choyshab va yostiq jildlarini Margʻilondagi kichik toʻquv sexida, tut ipagidan buyurtma qilamiz. Ipak sovuqda isitadi, yozda salqin turadi va yuvgan sari yumshoqlashadi.</p>
+        <a href="#mahsulotlar" class="btn btn-dark">Mahsulotlarni koʻrish</a>
+      </div>
+      <div class="hero-photos">
+        <img src="img/dastgoh.jpg" alt="Toʻquv dastgohidagi rangli adras" width="960" height="640">
+        <img src="img/pilla.jpg" alt="Ipak qurti pillalari" width="960" height="640">
+      </div>
+    </section>
+
+    <section class="section" id="mahsulotlar">
+      <div class="container">
+        <div class="section-head">
+          <h2>Mahsulotlar</h2>
+          <div class="filters" id="filters">
+            <button class="chip active" data-f="all">Hammasi</button>
+            <button class="chip" data-f="yotoq">Yotoq uchun</button>
+            <button class="chip" data-f="romol">Roʻmollar</button>
+          </div>
+        </div>
+        <div class="products" id="products"></div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="momme">
+      <div class="container momme-grid">
+        <div>
+          <h2>Momme nima?</h2>
+          <p class="muted">Momme — ipak matoning zichligi. Raqam qancha katta boʻlsa, mato shuncha qalin, ogʻir va uzoq xizmat qiladi. Bosing va farqini koʻring.</p>
+        </div>
+        <div class="momme">
+          <div class="momme-tabs" id="mommeTabs">
+            <button class="m-tab" data-m="16">16</button>
+            <button class="m-tab" data-m="19">19</button>
+            <button class="m-tab active" data-m="22">22</button>
+            <button class="m-tab" data-m="25">25</button>
+          </div>
+          <div class="momme-bar"><i id="mommeBar"></i></div>
+          <p class="momme-title" id="mommeTitle"></p>
+          <p class="muted small" id="mommeText"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="parvarish">
+      <div class="container care-grid">
+        <img src="img/choyshab.jpg" alt="Oq choyshab yozilgan karavot" loading="lazy" width="960" height="640">
+        <div>
+          <h2>Parvarish</h2>
+          <ul class="care">
+            <li><i class="fa-solid fa-temperature-low"></i><div><b>30 °C gacha, nozik rejim.</b> Ipak uchun maxsus yoki bolalar suyuq kukuni. Oqartiruvchi va konditsioner ishlatmang.</div></li>
+            <li><i class="fa-solid fa-shirt"></i><div><b>Toʻrli xaltada yuving.</b> Boshqa kiyimlar bilan aralashtirmang — tugma va zamoklar tolani tortadi.</div></li>
+            <li><i class="fa-solid fa-sun"></i><div><b>Soyada quriting.</b> Toʻgʻri quyosh nuri rangni oʻchiradi. Burab siqmang, sochiqqa oʻrab suvini oling.</div></li>
+            <li><i class="fa-solid fa-fire-flame-simple"></i><div><b>Teskari tomonidan dazmollang,</b> «ipak» rejimida, biroz nam holatda.</div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="biz">
+      <div class="container about-grid">
+        <div>
+          <h2>Biz haqimizda</h2>
+          <p>Doʻkonni Dilfuza va uning singlisi ochgan. Ikkalasi ham Margʻilonda oʻsgan, bobolari pilla yetishtirgan. Toshkentda yaxshi ipak choyshab topish qiyinligini koʻrib, 2023-yilda tanish toʻquvchilardan birinchi partiyani olib kelishgan.</p>
+          <p>Hamma mahsulot Margʻilonda toʻqiladi va Toshkentda tikiladi. Rangi va naqshi har partiyada biroz farq qilishi mumkin — bu qoʻl mehnatining belgisi.</p>
+        </div>
+        <div class="reviews">
+          <blockquote><p>«Yostiq jildini sochim uchun olgandim — ertalab chigallashmay qoldi. Ikkinchisini onamga sovgʻa qildim.»</p><cite>Kamola, Toshkent</cite></blockquote>
+          <blockquote><p>«Choyshab chiroyli, lekin birinchi yuvishda biroz kirishdi. Oʻlchamni bittaga kattaroq olish kerak ekan.»</p><cite>Jahongir, Namangan</cite></blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer-row">
+      <p class="logo">Ipakchi<span class="logo-badge">Toxa</span></p>
+      <div class="footer-links">
+        <a href="tel:+998901112233"><i class="fa-solid fa-phone"></i> +998 90 111 22 33</a>
+        <a href="https://t.me/" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i> Telegram</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram</a>
       </div>
     </div>
-  </section>
-
-  <!-- Product Showcase / Collection -->
-  <section class="section" id="collection">
-    <div class="container">
-      <div class="section-title-wrap text-center">
-        <span class="sub-heading">Kutyur Uy To'qimachiligi</span>
-        <h2>Eng Saralangan Ipak Mahsulotlari</h2>
-        <div class="gold-divider"></div>
-      </div>
-
-      <!-- Category Filter Tabs -->
-      <div class="filter-tabs">
-        <button class="tab-btn active" data-filter="all">Barchasi</button>
-        <button class="tab-btn" data-filter="bedding">Choyshab To'plamlari</button>
-        <button class="tab-btn" data-filter="sleepwear">Kastyum va Pijamalar</button>
-        <button class="tab-btn" data-filter="accessories">Ipak Niqob & Yostiqlar</button>
-      </div>
-
-      <div class="products-grid" id="productsGrid">
-        <!-- Product 1 -->
-        <div class="product-card" data-category="bedding">
-          <div class="card-img-wrap">
-            <div class="product-badge">Best Seller</div>
-            <div class="silk-texture-mock p1"></div>
-            <button class="btn-quick-add" data-id="1" data-name="Imperial Mulberry Choyshab To'plami" data-price="380">Savatga Qo'shish</button>
-          </div>
-          <div class="product-info">
-            <span class="prod-grade">22 Momme • 100% Tut Ipagi</span>
-            <h3>Imperial Mulberry Choyshab To'plami</h3>
-            <p class="price">$380.00 USD</p>
-          </div>
-        </div>
-
-        <!-- Product 2 -->
-        <div class="product-card" data-category="sleepwear">
-          <div class="card-img-wrap">
-            <div class="product-badge">Yangi</div>
-            <div class="silk-texture-mock p2"></div>
-            <button class="btn-quick-add" data-id="2" data-name="Nafis Ipak Kimono & Halati" data-price="240">Savatga Qo'shish</button>
-          </div>
-          <div class="product-info">
-            <span class="prod-grade">19 Momme • Marvarid Qaymoq</span>
-            <h3>Nafis Ipak Kimono & Halati</h3>
-            <p class="price">$240.00 USD</p>
-          </div>
-        </div>
-
-        <!-- Product 3 -->
-        <div class="product-card" data-category="accessories">
-          <div class="card-img-wrap">
-            <div class="silk-texture-mock p3"></div>
-            <button class="btn-quick-add" data-id="3" data-name="Beauty Rest Ipak Uyqu Niqobi" data-price="65">Savatga Qo'shish</button>
-          </div>
-          <div class="product-info">
-            <span class="prod-grade">25 Momme • Oltin Rang</span>
-            <h3>Beauty Rest Ipak Uyqu Niqobi</h3>
-            <p class="price">$65.00 USD</p>
-          </div>
-        </div>
-
-        <!-- Product 4 -->
-        <div class="product-card" data-category="bedding">
-          <div class="card-img-wrap">
-            <div class="silk-texture-mock p4"></div>
-            <button class="btn-quick-add" data-id="4" data-name="Qirollik Shokolad Yostiq Jildlari" data-price="120">Savatga Qo'shish</button>
-          </div>
-          <div class="product-info">
-            <span class="prod-grade">22 Momme • 2 dona to'plam</span>
-            <h3>Qirollik Shokolad Yostiq Jildlari</h3>
-            <p class="price">$120.00 USD</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Interactive Momme Guide Section -->
-  <section class="section bg-sand" id="silk-guide">
-    <div class="container">
-      <div class="guide-grid">
-        <div class="guide-text">
-          <span class="sub-heading">Ipak Zichligi va Sifat Mezonlari</span>
-          <h2>Momme (mm) nima va qay birini tanlash kerak?</h2>
-          <p>
-            Momme — ipak matosining zichligi va chidamliligini o'lchaydigan an'anaviy yapon birligi. Raqam qanchalik yuqori bo'lsa, ipak tolalari shunchalik zich, silliq va umri uzoq bo'ladi.
-          </p>
-          
-          <div class="momme-selector">
-            <div class="momme-btn-group">
-              <button class="m-select active" data-momme="19">19 Momme</button>
-              <button class="m-select" data-momme="22">22 Momme (Oltin Standart)</button>
-              <button class="m-select" data-momme="25">25 Momme (Ultra Kutyur)</button>
-            </div>
-            <div class="momme-details-box" id="mommeDetailsBox">
-              <h4 id="mommeTitle">19 Momme — Kundalik Nafislik</h4>
-              <p id="mommeDesc">Yengil, nafas oluvchi va yozgi pijama hamda yengil ro'mollar uchun eng qulay vazn. Teringizga salqinlik baxsh etadi.</p>
-              <div class="silk-perks">
-                <span><i class="fa-solid fa-check"></i> Gipooallergen</span>
-                <span><i class="fa-solid fa-check"></i> Termoregulyatsiya</span>
-                <span><i class="fa-solid fa-check"></i> Soch sinishini 43% kamaytiradi</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="guide-visual">
-          <div class="silk-showcase-box">
-            <div class="silk-drape-visual"></div>
-            <div class="silk-badge-stamp">
-              <span>OEKO-TEX®</span>
-              <small>STANDARD 100</small>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Philosophy -->
-  <section class="section" id="philosophy">
-    <div class="container text-center max-w-800">
-      <span class="sub-heading">MOLLEN Falsafasi</span>
-      <h2>"Sokinlik, Go'zallik va Vaqt Sinovidan O'tgan Sifat"</h2>
-      <p class="lead-quote">
-        Biz har bir mahsulotni shunchaki mato emas, balki sizning ruhiy xotirjamligingiz va salomatligingizning muhim bir qismi sifatida yaratamiz. Sintetik qo'shimchalardan xoli, tabiat bilan to'liq uyg'unlik.
-      </p>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="mollen-footer">
-    <div class="container footer-content">
-      <div class="f-brand">
-        <h3>MOLLEN <span class="toxa-sub">Toxa</span></h3>
-        <p>Premium ipak uy to'qimachiligi va kutyur mahsulotlari.</p>
-        <small>© 2026 Toxa (qodirovtoirbektts-jpg). Barcha huquqlar himoyalangan.</small>
-      </div>
-      <div class="f-links">
-        <h4>Kolleksiyalar</h4>
-        <a href="#collection">Yotoq to'plamlari</a>
-        <a href="#collection">Ipak Pijamalar</a>
-        <a href="#collection">Uyqu Niqoblari</a>
-      </div>
-      <div class="f-links">
-        <h4>Qo'llab-quvvatlash</h4>
-        <a href="#silk-guide">Ipakka qanday qarash kerak?</a>
-        <a href="#">Yetkazib berish xizmati</a>
-        <a href="#">Kafolat va qaytarish</a>
-      </div>
-      <div class="f-newsletter">
-        <h4>Privilege Club</h4>
-        <p>Yangi to'plamlar va shaxsiy takliflardan birinchi bo'lib xabardor bo'ling.</p>
-        <div class="input-subscribe">
-          <input type="email" placeholder="Elektron pochtangiz...">
-          <button class="btn btn-gold">Obuna</button>
-        </div>
-      </div>
-    </div>
+    <p class="small muted">Toshkent boʻylab yetkazish — 1–2 kun, viloyatlarga — pochta orqali 3–5 kun. Toʻlov: Click, Payme yoki qabul qilganda naqd.</p>
+    <p class="small muted">© 2026 IPAKCHI — oʻylab topilgan doʻkon, portfolio uchun UI namunasi. Muallif — Toxa. Fotosuratlar: Wikimedia Commons, <a href="#" id="creditsOpen">mualliflar</a>.</p>
+    <ul class="credits" id="credits" hidden>
+      <li>Toʻquv dastgohi — Peretz Partensky, CC BY 2.0</li>
+      <li>Pillalar — Armin Kübelbeck, CC BY-SA 3.0</li>
+      <li>Rangli ipak — Smriti tripathi, CC BY 3.0</li>
+      <li>Choyshab — Liz Lawley, CC BY-SA 2.0</li>
+    </ul>
   </footer>
 
-  <!-- Toast -->
-  <div class="toast-mollen" id="mollenToast">Savatga qo'shildi</div>
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Savat">
+    <div class="cart-head">
+      <h3>Savat</h3>
+      <button class="icon-btn" id="cartClose" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot">
+      <label class="check"><input type="checkbox" id="gift"><span>Sovgʻa qutisiga solish (+45 000 soʻm)</span></label>
+      <div class="cart-total"><span>Jami</span><strong id="cartTotal">0 soʻm</strong></div>
+      <button class="btn btn-dark btn-block" id="checkout">Buyurtma berish</button>
+    </div>
+  </aside>
 
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="app.js"></script>
 </body>
 </html>
